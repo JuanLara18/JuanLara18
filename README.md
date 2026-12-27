@@ -16,22 +16,18 @@
 
 ---
 
-Applied AI Engineer. At **Davivienda** I build governed agentic systems, connected to the bank's platforms, knowledge and data. Here you will find the tools I make for myself and the notes I write along the way.
+Applied AI Engineer. At **Davivienda** I build governed agentic systems, connected to the bank's platforms, knowledge and data. I am also doing a master's in artificial intelligence at **Universidad de los Andes**, focused on language and agents.
 
-## What I do
-
-- **Davivienda.** I lead the knowledge engineering cell. We build the governed platform that connects agents to the bank's knowledge and data.
-- **Universidad de los Andes.** M.Sc. in Artificial Intelligence, through 2027.
-- **Writing.** The knowledge layer for agents. Ontologies, semantic models, data contracts.
+The bank's code is private. What you will find here is what I build out of curiosity, and what I learn along the way.
 
 ## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JuanLara18/classifai"><strong>classifai</strong></a><br />
-      Classify any text dataset from one config file. OpenAI, Anthropic or Ollama, with structured outputs, clustering and HTML reports.<br />
-      <sub>Python · Pydantic · UMAP · HDBSCAN</sub>
+      <a href="https://github.com/JuanLara18/awesome-ai-roadmap"><strong>awesome-ai-roadmap</strong></a><br />
+      An open roadmap from ML foundations to LLMs, agents and production systems. Curated resources, project ideas, visual paths.<br />
+      <sub>Curated · Open source</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/JuanLara18/voxscribe"><strong>voxscribe</strong></a><br />
@@ -41,21 +37,21 @@ Applied AI Engineer. At **Davivienda** I build governed agentic systems, connect
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JuanLara18/awesome-ai-roadmap"><strong>awesome-ai-roadmap</strong></a><br />
-      An open roadmap from ML foundations to LLMs, agents and production systems. Curated resources, project ideas, visual paths.<br />
-      <sub>Curated · Open source</sub>
+      <a href="https://github.com/JuanLara18/classifai"><strong>classifai</strong></a><br />
+      Classify any text dataset from one config file. OpenAI, Anthropic or Ollama, with structured outputs, clustering and HTML reports.<br />
+      <sub>Python · Pydantic · UMAP · HDBSCAN</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JuanLara18/bank-agent-llm"><strong>bank-agent-llm</strong></a><br />
-      Parse bank statements, categorize transactions, explore them in the terminal or a dashboard. Fully offline.<br />
-      <sub>Python · Ollama · SQLite · Streamlit</sub>
+      <a href="https://github.com/JuanLara18/portfolio"><strong>portfolio</strong></a><br />
+      My site and blog, with the brand system and the CV built from source.<br />
+      <sub>React · Tailwind · LaTeX</sub>
     </td>
   </tr>
 </table>
 
-## Writing
+## Blog
 
-190+ engineering notes on production AI. Start with a series: [RAG: From Paper to Production](https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation) · [Agentic AI Engineering](https://juanlara18.github.io/portfolio/blog/field-notes/foundations-of-agentic-ai-llms-to-agents) · [The Knowledge Stack](https://juanlara18.github.io/portfolio/blog/field-notes/data-silos-breaking-information-barriers).
+190+ articles on agents, retrieval, evaluation and the mathematics underneath. Start with a series: [RAG: From Paper to Production](https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation) · [Agentic AI Engineering](https://juanlara18.github.io/portfolio/blog/field-notes/foundations-of-agentic-ai-llms-to-agents) · [The Knowledge Stack](https://juanlara18.github.io/portfolio/blog/field-notes/data-silos-breaking-information-barriers).
 
 <details>
 <summary><strong>Background</strong></summary>
