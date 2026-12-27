@@ -16,9 +16,7 @@
 
 ---
 
-I take AI agents from prototype to production, currently at **Davivienda**, one of Colombia's largest banks. I work on what decides whether they last: the information they rely on, how their answers are evaluated, and which data they are allowed to reach.
-
-Previously **Falabella**, **GenomAI**, **Harvard**.
+Applied AI Engineer. By day I build the knowledge that a bank's AI agents run on, and take those agents to production. Here you will find the tools I make for myself and the notes I write along the way.
 
 ## Now
 
