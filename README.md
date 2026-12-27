@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-night.svg" />
-  <img src="assets/brand/banner-day.svg" alt="Juan Lara. Frontier AI. Engineered for production. Applied AI Engineer, Production AI, Knowledge Systems." />
+  <img src="assets/brand/banner-day.svg" alt="Juan Lara. Frontier AI. Engineered for production. Applied AI Engineer, Agentic Systems, Knowledge Platforms." />
 </picture>
 
 [Portfolio](https://juanlara18.github.io/portfolio/) · [Blog](https://juanlara18.github.io/portfolio/blog) · [LinkedIn](https://www.linkedin.com/in/julara/) · [Email](mailto:larajuand@outlook.com)
@@ -16,15 +16,13 @@
 
 ---
 
-Applied AI Engineer. By day I build the knowledge that a bank's AI agents run on, and take those agents to production. Here you will find the tools I make for myself and the notes I write along the way.
+Applied AI Engineer. At **Davivienda** I build governed agentic systems, connected to the bank's platforms, knowledge and data. Here you will find the tools I make for myself and the notes I write along the way.
 
-## Now
+## What I do
 
-- **Davivienda.** I lead the knowledge engineering cell. We build the platform that gives the bank's agents tested, traceable information.
+- **Davivienda.** I lead the knowledge engineering cell. We build the governed platform that connects agents to the bank's knowledge and data.
 - **Universidad de los Andes.** M.Sc. in Artificial Intelligence, through 2027.
 - **Writing.** The knowledge layer for agents. Ontologies, semantic models, data contracts.
-
-<sub>Updated December 2026.</sub>
 
 ## Selected work
 
@@ -65,7 +63,7 @@ Applied AI Engineer. By day I build the knowledge that a bank's AI agents run on
 
 | Period | Role | |
 |---|---|---|
-| 2026 to now | Knowledge Data Engineer | Davivienda |
+| 2026 to present | Knowledge Data Engineer | Davivienda |
 | 2025 to 2026 | AI Engineer | Falabella |
 | 2025 | LLM/ML Specialist | GenomAI |
 | 2022 to 2025 | Research Associate, Machine Learning | Harvard University |
