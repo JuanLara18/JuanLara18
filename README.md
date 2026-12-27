@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-night.svg" />
-  <img src="assets/brand/banner-day.svg" alt="Juan Lara. Frontier AI. Engineered for production. AI Engineer, Production AI, Knowledge Systems." />
+  <img src="assets/brand/banner-day.svg" alt="Juan Lara. Frontier AI. Engineered for production. Applied AI Engineer, Production AI, Knowledge Systems." />
 </picture>
 
 [Portfolio](https://juanlara18.github.io/portfolio/) · [Blog](https://juanlara18.github.io/portfolio/blog) · [LinkedIn](https://www.linkedin.com/in/julara/) · [Email](mailto:larajuand@outlook.com)
@@ -10,23 +10,23 @@
 <img src="https://komarev.com/ghpvc/?username=JuanLara18&label=profile%20views&color=0e7490&style=flat-square&abbreviated=true" alt="Profile views" />
 <a href="https://github.com/JuanLara18?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/JuanLara18?style=flat-square&label=stars&color=0e7490" alt="GitHub stars" /></a>
 <a href="https://github.com/JuanLara18?tab=followers"><img src="https://img.shields.io/github/followers/JuanLara18?style=flat-square&label=followers&color=0e7490" alt="Followers" /></a>
-<a href="https://juanlara18.github.io/portfolio/blog"><img src="https://img.shields.io/badge/blog-180%2B%20posts-0e7490?style=flat-square" alt="Blog: 180+ posts" /></a>
+<a href="https://juanlara18.github.io/portfolio/blog"><img src="https://img.shields.io/badge/blog-190%2B%20posts-0e7490?style=flat-square" alt="Blog: 190+ posts" /></a>
 
 </div>
 
 ---
 
-AI Engineer building production AI since 2022. Banking, retail logistics, healthcare AI, academic research. Currently at **Davivienda**. Previously **Falabella**, **GenomAI**, **Harvard**.
+I take AI agents from prototype to production in a regulated bank, and I build the platform that lets other teams do the same. Currently at **Davivienda**. Previously **Falabella**, **GenomAI**, **Harvard**.
 
-My focus is what production demands that papers omit. Scale. Governance. Evaluation.
+My focus is what production demands that papers omit. Evaluation. Governance. Scale.
 
 ## Now
 
-- **Davivienda.** Knowledge Data Engineer in the AI First program. I lead the knowledge-base cell: the semantic layer that grounds the bank's AI agents in verifiable, traceable business context.
+- **Davivienda.** I lead the knowledge engineering cell. We give the bank's AI agents information they can trace to a source, and access to data that respects each person's permissions.
 - **Universidad de los Andes.** M.Sc. in Artificial Intelligence, through 2027.
 - **Writing.** The knowledge layer for agents. Ontologies, semantic models, data contracts.
 
-<sub>Updated November 2026.</sub>
+<sub>Updated December 2026.</sub>
 
 ## Selected work
 
@@ -59,7 +59,7 @@ My focus is what production demands that papers omit. Scale. Governance. Evaluat
 
 ## Writing
 
-180+ engineering notes on production AI. Start with a series: [RAG: From Paper to Production](https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation) · [Agentic AI Engineering](https://juanlara18.github.io/portfolio/blog/field-notes/foundations-of-agentic-ai-llms-to-agents) · [The Knowledge Stack](https://juanlara18.github.io/portfolio/blog/field-notes/data-silos-breaking-information-barriers).
+190+ engineering notes on production AI. Start with a series: [RAG: From Paper to Production](https://juanlara18.github.io/portfolio/blog/research/rag-retrieval-augmented-generation) · [Agentic AI Engineering](https://juanlara18.github.io/portfolio/blog/field-notes/foundations-of-agentic-ai-llms-to-agents) · [The Knowledge Stack](https://juanlara18.github.io/portfolio/blog/field-notes/data-silos-breaking-information-barriers).
 
 <details>
 <summary><strong>Background</strong></summary>
@@ -67,13 +67,13 @@ My focus is what production demands that papers omit. Scale. Governance. Evaluat
 
 | Period | Role | |
 |---|---|---|
-| 2026 to now | Knowledge Data Engineer · AI First | Davivienda |
+| 2026 to now | Knowledge Data Engineer | Davivienda |
 | 2025 to 2026 | AI Engineer | Falabella |
 | 2025 | LLM/ML Specialist | GenomAI |
 | 2022 to 2025 | Research Associate · ML Specialist | Harvard University |
 | 2024 to 2025 | Data Scientist | Ipsos |
 
-Computer Science + Mathematics dual degree, Universidad Nacional de Colombia, 4.7/5.0.
+Degrees in Computer Science and Mathematics, Universidad Nacional de Colombia, 4.7/5.0.
 
 </details>
 
